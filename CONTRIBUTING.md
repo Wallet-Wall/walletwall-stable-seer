@@ -2,6 +2,9 @@
 
 Thank you for your interest in `walletwall-stable-seer`.
 
+> [!NOTE]
+> This repository is retired and no longer maintained, so it is not accepting pull requests or feature requests. See the [README](README.md) for its status. The guidance below is kept as a historical record.
+
 ## Before Contributing
 
 Read `docs/PUBLIC_SAFE_SCOPE.md` carefully. This repository has a strict public-safe boundary. Contributions that introduce private API keys, wallet connection logic, transaction flows, paid execution paths, or production secrets will not be accepted.

@@ -1,8 +1,11 @@
 # Stable Seer
 
+> [!IMPORTANT]
+> **Retired · no longer maintained.** WalletWall retired the standalone Stable Seer surface: `/stable-seer` and `stable.walletwall.org` now redirect to the [Stablecoin Vault](https://vault.walletwall.org/), and stablecoin peg and supply evidence remains in the hosted application where a surviving feature needs it. This repository is kept as a historical, fixture-only demo of the retired surface. For current status, see [What you can use today](https://docs.walletwall.org/concepts/product-status).
+
 Stable Seer is a read-only stablecoin peg monitor. Enter a search query to filter stablecoins by symbol, name, or issuer. Click any coin to see peg price, deviation, total liquidity, pool breakdown, and chain coverage — all from a single focused surface.
 
-Stable Seer is part of the WalletWall organization's public research and demonstration surface — a conceptual, read-only preview of the peg-monitoring surface in the [WalletWall](https://walletwall.org) analytics suite, not the complete production application. It runs on static fixture data as documented below; production behavior is not represented here unless explicitly documented.
+Stable Seer is part of the WalletWall organization's public research and demonstration surface — a conceptual, read-only preview of [WalletWall](https://walletwall.org)'s former peg-monitoring surface, not the complete production application. It runs on static fixture data as documented below; production behavior is not represented here unless explicitly documented.
 
 > **No wallet connection required.** Stable Seer never asks for private keys, seed phrases, or transaction signatures. All data is read-only from static fixture data unless wired by the user to their own read-only source.
 
@@ -19,7 +22,7 @@ Stable Seer is part of the WalletWall organization's public research and demonst
 
 ## Tech Stack
 
-- React 18 + Vite 6
+- React 19 + Vite 8
 - Static fixture data (no live API dependencies)
 - Vitest + Testing Library for tests
 
@@ -54,11 +57,11 @@ See `docs/DATA_FIXTURES.md` for the full fixture schema.
 
 ## Contributing
 
-See [CONTRIBUTING.md](CONTRIBUTING.md).
+This repository is no longer maintained and is not accepting contributions. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Security
 
-See [SECURITY.md](SECURITY.md). To report a vulnerability, open a GitHub Security Advisory or email security@walletwall.org.
+See [SECURITY.md](SECURITY.md). To raise a security concern, follow the [WalletWall organization security policy](https://github.com/Wallet-Wall/.github/blob/main/SECURITY.md).
 
 ## Data Attribution
 
