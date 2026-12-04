@@ -6,16 +6,14 @@
 
 ## Reporting a Vulnerability
 
-If you discover a security issue in this repository, please report it privately rather than opening a public issue.
-
-**Contact:** security@walletwall.org (or open a GitHub Security Advisory on this repository)
+This repository is retired and no longer maintained. To report a security issue, follow the [WalletWall organization security policy](https://github.com/Wallet-Wall/.github/blob/main/SECURITY.md), and do not post sensitive details in a public issue.
 
 Please include:
 - A description of the issue
 - Steps to reproduce
 - Your assessment of impact
 
-We will acknowledge reports within 72 hours and aim to resolve confirmed issues within 14 days.
+Reports are reviewed as the organization policy describes. Response times may vary, and no fix timeline is promised for this retired repository.
 
 ## Secret Handling
 
